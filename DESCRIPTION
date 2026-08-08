@@ -50,11 +50,11 @@ Suggests:
     knitr,
     rmarkdown
 Remotes:
-    Giotto=github::drieslab/Giotto,
-    GiottoClass=github::drieslab/GiottoClass,
-    GiottoUtils=github::drieslab/GiottoUtils,
-    GiottoVisuals=github::drieslab/GiottoVisuals,
-    GiottoData=github::drieslab/GiottoData,
+    Giotto=github::giotto-suite/Giotto,
+    GiottoClass=github::giotto-suite/GiottoClass,
+    GiottoUtils=github::giotto-suite/GiottoUtils,
+    GiottoVisuals=github::giotto-suite/GiottoVisuals,
+    GiottoData=github::giotto-suite/GiottoData,
     dbMatrix=github::dbverse-org/dbmatrix-r,
     dbProject=github::dbverse-org/dbproject-r,
     dbSpatial=github::dbverse-org/dbspatial-r
