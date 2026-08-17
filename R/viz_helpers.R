@@ -120,7 +120,7 @@
     {
       poly_info <- GiottoClass::getPolygonInfo(
         gobject,
-        polygon_name = spat_unit,
+        name = spat_unit,
         return_giottoPolygon = TRUE
       )
 
@@ -257,7 +257,7 @@
   if (is.null(polygon_name)) polygon_name <- GiottoClass::activeSpatUnit(gobject)
   
   poly_obj <- tryCatch(
-    Giotto::getPolygonInfo(gobject, polygon_name = polygon_name, return_giottoPolygon = TRUE),
+    Giotto::getPolygonInfo(gobject, name = polygon_name, return_giottoPolygon = TRUE),
     error = function(e) NULL
   )
   
@@ -265,7 +265,7 @@
     # Cast dbSpatial to terra SpatVector (via sf)
     poly_mem <- terra::vect(sf::st_as_sf(poly_obj@spatVector))
     poly_obj@spatVector <- poly_mem
-    gobject <- Giotto::setPolygonInfo(gobject, x = poly_obj, polygon_name = polygon_name)
+    gobject <- Giotto::setPolygonInfo(gobject, x = poly_obj, name = polygon_name)
   }
   gobject
 }
